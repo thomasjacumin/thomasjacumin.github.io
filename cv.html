@@ -16,6 +16,21 @@
                 display: flex;
                 flex-flow: column;
             }
+          
+            @media (min-width: 1400px) {
+                .image-sticky {
+                    position: sticky;
+                    top: 8px;
+                    height: calc(100vh - 16px);
+                    align-self: flex-start;
+                }
+
+                .image-sticky img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
         </style>
     </head>
     <body style="background-color: #e1eacb;">
@@ -80,7 +95,7 @@
                             <p class="card-text">
                                 <h5>Publications</h5>
                                 <ul>
-                                    <li>Zakaria Belhachmi and Thomas Jacumin. <i>Optimal Transport Model of Optical Flow Estimation: Constant and Varying Illumination Cases</i>. hal:04829141. Dec. 2024. hal: <a href="https://hal.science/hal-04829141" target="_blank">hal-04829141</a> (Accepted in <i>Journal of Mathematical Study</i>).</li>
+                                    <li>Zakaria Belhachmi and Thomas Jacumin. <i>Optimal Transport Model of Optical Flow Estimation: Constant and Varying Illumination Cases</i>. hal:04829141. September 2026. hal: <a href="https://hal.science/hal-04829141v2" target="_blank">hal-04829141</a> (Accepted in <i>Journal of Mathematical Study</i>).</li>
                                     <li>Thomas Jacumin and Andreas Langer, 2025. An Adaptive Finite Difference Method for Total Variation Minimization. Numer Algor. doi: <a href="https://doi.org/10.1007/s11075-025-02044-6" target="_blank">10.1007/s11075-025-02044-6</a>.</li>
                                     <li>Zakaria Belhachmi and Thomas Jacumin. “Adjoint Method in PDE-Based Image Compression.” <i>Asymptotic Analysis</i>, October 7, 2024, 1–28. doi: <a href="https://doi.org/10.3233/ASY-241944" target="_blank">10.3233/ASY-241944</a>.</li>
                                     <li>Zakaria Belhachmi and Thomas Jacumin. “Optimal interpolation data for PDE-based compression of images with noise”. en. In: <i>Communications in Nonlinear Science and Numerical Simulation</i> 109 (June 2022), p. 106278. issn: 1007-5704. doi: <a href="https://doi.org/10.1016/j.cnsns.2022.106278" target="_blank">10.1016/j.cnsns.2022.106278</a>.</li>
@@ -205,10 +220,10 @@
                         </div>
                     </div>
                 </div>
-
+              
                 <div class="col-xxl-2 p-2">
-                    <div class="card p-3 h-100" style="background-color: #faf7d8; border-radius: 30px; border: 0;">
-                        <img class="h-100" style="object-fit: cover; border-radius: 30px;" src="resources/images/IMG20191001134015-modifié.jpg" />
+                    <div class="card p-3 image-sticky" style="background-color: #faf7d8; border-radius: 30px; border: 0;">
+                        <img style="object-fit: cover; border-radius: 30px;" src="resources/images/IMG20191001134015-modifié.jpg" />
                     </div>
                 </div>
 

@@ -18,6 +18,21 @@
                 flex-flow: column;
                 background-color: black;
             }
+          
+            @media (min-width: 1400px) {
+                .image-sticky {
+                    position: sticky;
+                    top: 8px;
+                    height: calc(100vh - 16px);
+                    align-self: flex-start;
+                }
+
+                .image-sticky img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
         </style>
 				<script type="application/ld+json">
 						{
@@ -133,14 +148,14 @@
                             </p>
                         </div>
                         <div class="card-footer mt-2 text-center" style="background-color: #728255; border-radius: 30px; color: #faf7d8;">
-                            <p class="card-text">Last updated: September 2026.</p>
+                            <p class="card-text">Last updated: November 2026.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="col-xxl-2 p-2">
-                    <div class="card p-3 h-100" style="background-color: #faf7d8; border-radius: 30px; border: 0;">
-                        <img class="h-100" style="object-fit: cover; border-radius: 30px;" src="resources/images/PXL_20230301_083021357.jpg" />
+                    <div class="card p-3 image-sticky" style="background-color: #faf7d8; border-radius: 30px; border: 0;">
+                        <img style="object-fit: cover; border-radius: 30px;" src="resources/images/PXL_20230301_083021357.jpg" />
                     </div>
                 </div>
 
