@@ -114,6 +114,22 @@ h1, h2, h3, h4, h5, h6 {
     letter-spacing: 0.01em;
 }
 
+/* The brand can shrink (with an ellipsis) so the toggler stays on the same row */
+.site-nav .navbar-brand {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Drop "'s Homepage" where space is tight: very small screens, and the
+   range where the expanded menu is too wide to sit next to the full title */
+@media (max-width: 450px), (min-width: 992px) and (max-width: 1199.98px) {
+    .site-nav .brand-suffix {
+        display: none;
+    }
+}
+
 .site-nav .navbar-nav {
     gap: 0.25rem;
 }
