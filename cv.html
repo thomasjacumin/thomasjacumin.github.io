@@ -6,36 +6,11 @@
         <link rel="icon" type="image/png" href="https://connect.matheor.com/api/users/880eb850-2305-485f-9920-c9e1953fdd6b/profile-picture.png">
         <title>Thomas Jacumin's Homepage</title>
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-        <style>
-            html, body {
-                height: 100%;
-                width: 100%;
-            }
-
-            body {
-                display: flex;
-                flex-flow: column;
-            }
-          
-            @media (min-width: 1400px) {
-                .image-sticky {
-                    position: sticky;
-                    top: 8px;
-                    height: calc(100vh - 16px);
-                    align-self: flex-start;
-                }
-
-                .image-sticky img {
-                    width: 100%;
-                    height: 100%;
-                    object-fit: cover;
-                }
-            }
-        </style>
+        <link href="resources/css/style.css" rel="stylesheet">
     </head>
-    <body style="background-color: #e1eacb;">
+    <body>
         <header>
-            <nav class="navbar navbar-expand-lg p-3" style="background-color: #728255; border-radius: 0 0 30px 30px;" data-bs-theme="dark">
+            <nav class="navbar navbar-expand-lg p-3 site-nav" data-bs-theme="dark">
                 <div class="container-fluid">
                     <a class="navbar-brand" href="index.html">Thomas Jacumin's Homepage</a>
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -67,14 +42,14 @@
             </nav>
         </header>
 
-        <div class="container-fluid fill-height" style="flex-grow: 1;">
+        <div class="container-fluid fill-height site-main">
             <div class="row h-100">
             
                 <div class="col p-2">
 
-                    <div class="card p-3 h-100" style="background-color: #faf7d8; border-radius: 30px; border: 0;">
-                        <h5 class="card-title p-3 text-center" style="background-color: #728255; border-radius: 30px; color: #faf7d8;">Curriculum Vitae</h5>
-                        <div class="card-body p-4 overflow-auto mb-2" style="width: 100%; text-align: justify; background-color: #faed62; border-radius: 30px; color: #595333;">
+                    <div class="card p-3 h-100 panel">
+                        <h5 class="card-title p-3 text-center pill">Curriculum Vitae</h5>
+                        <div class="card-body p-4 overflow-auto mb-2 content">
 
                             <p class="card-text"> 
                                 You can download my CV (<a href="resources/documents/CV-JACUMIN.pdf" target="_blank">.pdf</a>).
@@ -91,14 +66,14 @@
                                 </ul>
                             </p>
                         </div>
-                        <div class="card-body p-4 overflow-auto mb-2" style="width: 100%; text-align: justify; background-color: #faed62; border-radius: 30px; color: #595333;">
+                        <div class="card-body p-4 overflow-auto mb-2 content">
                             <p class="card-text">
                                 <h5>Publications</h5>
                                 <ul>
-                                    <li>Zakaria Belhachmi and Thomas Jacumin. <i>Optimal Transport Model of Optical Flow Estimation: Constant and Varying Illumination Cases</i>. hal:04829141. September 2026. hal: <a href="https://hal.science/hal-04829141v2" target="_blank">hal-04829141</a> (Accepted in <i>Journal of Mathematical Study</i>).</li>
-                                    <li>Thomas Jacumin and Andreas Langer, 2025. An Adaptive Finite Difference Method for Total Variation Minimization. Numer Algor. doi: <a href="https://doi.org/10.1007/s11075-025-02044-6" target="_blank">10.1007/s11075-025-02044-6</a>.</li>
-                                    <li>Zakaria Belhachmi and Thomas Jacumin. “Adjoint Method in PDE-Based Image Compression.” <i>Asymptotic Analysis</i>, October 7, 2024, 1–28. doi: <a href="https://doi.org/10.3233/ASY-241944" target="_blank">10.3233/ASY-241944</a>.</li>
-                                    <li>Zakaria Belhachmi and Thomas Jacumin. “Optimal interpolation data for PDE-based compression of images with noise”. en. In: <i>Communications in Nonlinear Science and Numerical Simulation</i> 109 (June 2022), p. 106278. issn: 1007-5704. doi: <a href="https://doi.org/10.1016/j.cnsns.2022.106278" target="_blank">10.1016/j.cnsns.2022.106278</a>.</li>
+                                    <li>Zakaria Belhachmi and Thomas Jacumin. “Optimal Transport Model of Optical Flow Estimation: Constant and Varying Illumination Cases.” Accepted in <i>Journal of Mathematical Study</i>, September 2026. hal: <a href="https://hal.science/hal-04829141v2" target="_blank">hal-04829141</a>.</li>
+                                    <li>Thomas Jacumin and Andreas Langer. “An Adaptive Finite Difference Method for Total Variation Minimization.” <i>Numerical Algorithms</i>, March 2025. doi: <a href="https://doi.org/10.1007/s11075-025-02044-6" target="_blank">10.1007/s11075-025-02044-6</a>.</li>
+                                    <li>Zakaria Belhachmi and Thomas Jacumin. “Adjoint Method in PDE-Based Image Compression.” <i>Asymptotic Analysis</i>, October 2024, 1–28. doi: <a href="https://doi.org/10.3233/ASY-241944" target="_blank">10.3233/ASY-241944</a>.</li>
+                                    <li>Zakaria Belhachmi and Thomas Jacumin. “Optimal Interpolation Data for PDE-Based Compression of Images with Noise.” <i>Communications in Nonlinear Science and Numerical Simulation</i> 109 (June 2022): 106278. doi: <a href="https://doi.org/10.1016/j.cnsns.2022.106278" target="_blank">10.1016/j.cnsns.2022.106278</a>.</li>
                                 </ul>
                             </p>
                           
@@ -112,20 +87,21 @@
                             <p class="card-text">
                                 <h5>Preprints</h5>
                                 <ul>
-                                    <li>Thomas Jacumin, Roland Masson, Laurent Jeannin and Arthur Dartois. <i>A Coats-Based Formulation for Multiphase Reactive Transport Accounting for Aqueous Phase Disappearance</i>. November 23, 2026. doi: <a href="https://doi.org/10.48550/ARXIV.2611.27930" target="_blank">10.48550/arXiv.2611.27930</a> (submitted to <i>Computational Geosciences</i>).</li>
-                                    <li>Zakaria Belhachmi and Thomas Jacumin. <i>Iterative Approach to Image Compression with Noise: Optimizing Spatial and Tonal Data</i>. arXiv:2209.14706. Sept. 2022. doi: <a href="https://doi.org/10.48550/arXiv.2209.14706" target="_blank">10.48550/arXiv.2209.14706</a>.</li>
+                                    <li>Thomas Jacumin, Roland Masson, Laurent Jeannin, and Arthur Dartois. “A Coats-Based Formulation for Multiphase Reactive Transport Accounting for Aqueous Phase Disappearance.” Preprint submitted to <i>Computational Geosciences</i>, November 2026. doi: <a href="https://doi.org/10.48550/arXiv.2611.27930" target="_blank">10.48550/arXiv.2611.27930</a>.</li>
+                                    <li>Zakaria Belhachmi and Thomas Jacumin. “Iterative Approach to Image Compression with Noise: Optimizing Spatial and Tonal Data.” Preprint, September 2022. doi: <a href="https://doi.org/10.48550/arXiv.2209.14706" target="_blank">10.48550/arXiv.2209.14706</a>.</li>
                                 </ul>
                             </p>
                         </div>
-                        <div class="card-body p-4 overflow-auto mb-2" style="width: 100%; text-align: justify; background-color: #faed62; border-radius: 30px; color: #595333;">
+                        <div class="card-body p-4 overflow-auto mb-2 content">
                             <p class="card-text">
-                                <h5>Upcoming Conferences and Talks</h5>
+                                <!-- <h5>Upcoming Conferences and Talks</h5>
                                 <ul>
                                     <li>December 2026: A Coats-Based Formulation for Multiphase Reactive Transport: Application to Hydrogen Storage in Porous Media, <i>PEPR MATHSOUT, France</i> (<a href="https://www.maths-vives.fr/projet/mathsout/" target="_blank">website</a>)</li>
-                                </ul>
+                                </ul> -->
                               
                                 <h5>Past Conferences and Talks</h5>
                                 <ul>
+                                    <li>December 2026: A Coats-Based Formulation for Multiphase Reactive Transport Accounting for Aqueous Phase Disappearance, <i>PEPR MATHSOUT, France</i> (<a href="https://www.maths-vives.fr/projet/mathsout/" target="_blank">website</a>, <a href="resources/documents/beamers/mathsout-2026.pdf" target="_blank">slides</a>)</li>
                                     <li>November 2026: A Coats-Based Formulation for Multiphase Reactive Transport: Application to Hydrogen Storage in Porous Media, <i>GdR HydroGEMM, France</i> (<a href="https://hydrogemm-2026.sciencesconf.org" target="_blank">website</a>, <a href="resources/documents/beamers/hydrogemm-2026.pdf" target="_blank">slides</a>)</li>
                                     <li>October 2026: A Coats-Based Formulation for Multiphase Reactive Transport: Application to Hydrogen Storage in Porous Media, <i>RT Terre et Énergies, France</i> (<a href="https://rtte2026cnrs.sciencesconf.org/" target="_blank">website</a>, <a href="resources/documents/beamers/rtte-2026.pdf" target="_blank">slides</a>)</li>
                                     <li>September 2026: A Coats-Based Formulation for Multiphase Reactive Transport: Application to Hydrogen Storage in Porous Media, <i>ECMOR, Portugal</i> (<a href="https://eage.eventsair.com/ecmor-2026/" target="_blank">website</a>, <a href="resources/documents/beamers/ecmor-2026.pdf" target="_blank">slides</a>, <a href="resources/documents/beamers/Poster-ECMOR-2026.pdf" target="_blank">poster</a>)</li>
@@ -143,7 +119,7 @@
                                 </ul>
                             </p>
                         </div>
-                        <div class="card-body p-4 overflow-auto mb-2" style="width: 100%; text-align: justify; background-color: #faed62; border-radius: 30px; color: #595333;">
+                        <div class="card-body p-4 overflow-auto mb-2 content">
                             <p class="card-text">
                                 <h5>Experiences</h5>
                                 <ul>
@@ -153,7 +129,7 @@
                                 </ul>
                             </p>
                         </div>
-                        <div class="card-body p-4 overflow-auto mb-2" style="width: 100%; text-align: justify; background-color: #faed62; border-radius: 30px; color: #595333;">
+                        <div class="card-body p-4 overflow-auto mb-2 content">
                             <p class="card-text">
                                 <h5>Teaching</h5>
                                 <ul>
@@ -164,7 +140,7 @@
                                 </ul>
                             </p>
                         </div>
-                        <div class="card-body p-4 overflow-auto mb-2" style="width: 100%; text-align: justify; background-color: #faed62; border-radius: 30px; color: #595333;">
+                        <div class="card-body p-4 overflow-auto mb-2 content">
                             <p class="card-text">
                                 <h5>Work Groups</h5>
                                 <ul>
@@ -182,7 +158,7 @@
                             </p>
                         </div>
                         
-                        <div class="card-body p-4 overflow-auto mb-2" style="width: 100%; text-align: justify; background-color: #faed62; border-radius: 30px; color: #595333;">
+                        <div class="card-body p-4 overflow-auto mb-2 content">
                             <p class="card-text">
                                 <h5>Skills</h5>
                                 <ul>
@@ -193,7 +169,7 @@
                                 </ul>
                             </p>
                         </div>
-                        <div class="card-body p-4 overflow-auto mb-2" style="width: 100%; text-align: justify; background-color: #faed62; border-radius: 30px; color: #595333;">
+                        <div class="card-body p-4 overflow-auto mb-2 content">
                             <p class="card-text">
                                 <h5>Other Experiences</h5>
                                 <ul>
@@ -204,7 +180,7 @@
                                 </ul>
                             </p>
                         </div>
-                        <div class="card-body p-4 overflow-auto" style="width: 100%; text-align: justify; background-color: #faed62; border-radius: 30px; color: #595333;">
+                        <div class="card-body p-4 overflow-auto content">
                             <p class="card-text">
                                 <h5>Referees</h5>
                                 <ul>
@@ -215,15 +191,15 @@
                             </p>
 
                         </div>
-                        <div class="card-footer mt-2 text-center" style="background-color: #728255; border-radius: 30px; color: #faf7d8;">
+                        <div class="card-footer mt-2 text-center pill">
                             <p class="card-text">Last updated: November 2026.</p>
                         </div>
                     </div>
                 </div>
               
                 <div class="col-xxl-2 p-2">
-                    <div class="card p-3 image-sticky" style="background-color: #faf7d8; border-radius: 30px; border: 0;">
-                        <img style="object-fit: cover; border-radius: 30px;" src="resources/images/IMG20191001134015-modifié.jpg" />
+                    <div class="card p-3 image-sticky panel">
+                        <img src="resources/images/IMG20191001134015-modifié.jpg" />
                     </div>
                 </div>
 
