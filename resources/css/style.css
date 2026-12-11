@@ -322,8 +322,18 @@ h1, h2, h3, h4, h5, h6 {
     text-decoration-color: currentColor;
 }
 
-/* News: the date becomes a small olive badge */
-.news li > u:first-child {
+/* Dated lists (news, CV): the leading date becomes a small badge,
+   which replaces the bullet (and its indentation) */
+.panel .content ul.dated {
+    padding-left: 0;
+}
+
+.dated li:has(> u:first-child) {
+    list-style: none;
+}
+
+/* Pill badge */
+.dated li > u:first-child {
     display: inline-block;
     padding: 0 0.6rem;
     margin-right: 0.15rem;
@@ -333,6 +343,7 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 0.85em;
     font-weight: 700;
     text-decoration: none;
+    white-space: nowrap;
 }
 
 /* ---------------------------------------------------------------------------
