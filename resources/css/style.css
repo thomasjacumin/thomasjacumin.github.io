@@ -280,7 +280,8 @@ h1, h2, h3, h4, h5, h6 {
     .image-sticky {
         position: sticky;
         top: 8px;
-        height: calc(100vh - 16px);
+        /* set by resources/js/side-image.js; full height without JS */
+        height: var(--side-image-height, calc(100vh - 16px));
         align-self: flex-start;
     }
 
